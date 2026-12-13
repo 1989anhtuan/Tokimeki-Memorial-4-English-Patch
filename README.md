@@ -32,4 +32,4 @@ Every donation helps us translate more retro games.
 Here's my PayPal email: Zaaaaa_imp@yahoo.com
 
 Thank you so much, brother!
-
+Feedback issue game : https://discord.gg/ypWktUDae
