@@ -7,21 +7,16 @@ Platform: PSP
 
 Language: English
 
-Version: Beta
+Version: V1 Beta
 
+Price: Completely FREE
 
-About this project
-A free, unofficial English translation patch for Tokimeki Memorial 4 on PSP.
-Download
-Download the English Patch
+This is an unofficial, AI-assisted English fan translation. As this is a beta release, some translation errors and technical issues may still occur.
 
-This patch is completely FREE. If you paid for this patch, you have been scammed!
-❤️ Support the project
+Please report any bugs or translation errors.
+
 Donations are entirely optional and help support future retro game translation projects.
-Ảnh QR donate của bạnDonate via PayPal
 
+If you paid to obtain this patch, you have been SCAMMED!
 
-Credits
 Translation project by Hội Hoài Niệm.
-
-Official Facebook Community
