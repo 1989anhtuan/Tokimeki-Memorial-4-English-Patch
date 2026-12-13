@@ -29,6 +29,7 @@ This patch is completely FREE.
 If you enjoy our work, consider supporting us.
 Every donation helps us translate more retro games.
 
-[![Donate via PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal)](Zaaaaa_imp@yahoo.com)
+Here's my PayPal email: Zaaaaa_imp@yahoo.com
 
-### Scan QR Code to Donate
+Thank you so much, brother!
+
